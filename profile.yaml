@@ -1,0 +1,158 @@
+business:
+  role: COO
+  domain: заказная разработка, AI-агенты
+  headcount: 190
+  jurisdictions:
+  - BY
+  - RU
+  - AM
+  - KZ
+  cost_drivers:
+  - ФОТ
+  - курсы валют
+  - стоимость капитала
+  - налоги
+  processes:
+  - недельные отчёты
+  - дашборды
+  - OKR
+  - найм
+  - партнёрки
+  strategic_goals:
+  - рост маржинальности
+  - масштабирование AI-направления
+  keywords:
+  - заказная разработка
+  - AI агенты
+  - аутсорс
+  - ФОТ
+  - ПВТ
+finance:
+  deposits:
+    currencies:
+    - RUB
+    rate_sensitivity: high
+    notes: чувствителен к снижению ставок по вкладам
+  credits:
+    has_mortgage: false
+    floating_rate: false
+  investments:
+    instruments:
+    - облигации
+    - акции
+    horizon: long
+  currencies:
+  - RUB
+  - USD
+  - AMD
+  - BYN
+  risk_appetite: medium
+  keywords:
+  - ключевая ставка
+  - вклад
+  - облигации
+  - курс
+  - налог
+health:
+  conditions: []
+  allergies: []
+  medications: []
+  sports:
+  - сноуборд
+  - поездки в горы
+  checkups: []
+  keywords:
+  - отравление
+  - отзыв продукта
+  - лекарство
+  - травма
+  - сноуборд
+family:
+  members: []
+  children: []
+  locations: []
+  responsibilities: []
+  keywords:
+  - дети
+  - образование
+  - безопасность
+  - семья
+technology:
+  stack:
+  - REST
+  - Kafka
+  - SQL
+  - Python
+  learning_goals:
+  - интеграционные паттерны
+  - протоколы и стандарты интеграции
+  - архитектура интеграций
+  tools:
+  - Postman
+  - Ollama
+  - ChromaDB
+  interests:
+  - AI-агенты
+  - локальные LLM
+  - автоматизация
+  keywords:
+  - Kafka
+  - REST
+  - API
+  - интеграция
+  - Postman
+  - LLM
+  - Spring Boot
+  - Docker
+  - фреймворк
+  - протокол
+  - инфраструктура
+  - RSA
+  - токен
+  - RAG
+  - CI/CD
+  - производительность
+  tools_scope: инструменты и новые способы применения уже известных технологий
+future_vision:
+  horizon_10y: поддержка одарённых детей и их семей
+  career_goal: Lead System Analyst
+  values:
+  - честность
+  - эффективность
+  - развитие людей
+  long_term_bets:
+  - AI в образовании
+  - сообщества развития
+  keywords:
+  - образование
+  - одарённые дети
+  - AI в образовании
+  - сообщество
+security:
+  digital:
+    services: []
+    concerns:
+    - утечки данных
+    - фишинг
+    - защита интеллектуальной собственности
+  physical:
+    concerns:
+    - поездки в горы
+    - автомобиль
+  food_safety:
+    stores:
+    - Ашан
+    categories:
+    - соки
+    - молочные продукты
+  travel_risks:
+    regions: []
+  red_lines:
+  - не покупать продукты из стоп-листа
+  - не использовать сервисы с подтверждённой утечкой
+  keywords:
+  - утечка
+  - взлом
+  - отравление
+  - отзыв
+  - мошенничество

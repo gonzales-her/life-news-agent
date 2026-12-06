@@ -1,0 +1,49 @@
+{
+  "fingerprint": "f0188c586d74fd34",
+  "dataset_sha": "be447852b02892d5",
+  "at": "2026-12-03T21:34:51",
+  "pass_count": 14,
+  "strict": {
+    "tp": 7,
+    "fp": 7,
+    "fn": 0,
+    "tn": 26
+  },
+  "strict_prf": [
+    0.5,
+    1.0,
+    0.667
+  ],
+  "loose_prf": [
+    0.571,
+    0.727,
+    0.64
+  ],
+  "slot_hits": 0,
+  "slot_total": 7,
+  "fallback": 0,
+  "drops": 26,
+  "fp_ids": [
+    "9",
+    "19",
+    "24",
+    "25",
+    "37",
+    "39",
+    "40"
+  ],
+  "fn_ids": [],
+  "catalog_sha": "8a59dbce44ee860d",
+  "label_sha": "a5a43e9b25e60529",
+  "regressions": [
+    "9",
+    "24",
+    "25",
+    "39"
+  ],
+  "fixed": [
+    "8",
+    "15",
+    "28"
+  ]
+}

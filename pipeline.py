@@ -1,0 +1,1 @@
+[содержимое baseline pipeline.py]

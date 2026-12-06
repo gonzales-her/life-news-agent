@@ -1,0 +1,77 @@
+sources:
+  - name: "РБК"
+    url: "https://rssexport.rbc.ru/rbcnews/news/30/full.rss"
+    type: "rss"
+    reliability: 0.8
+
+  - name: "Коммерсантъ"
+    url: "https://www.kommersant.ru/RSS/news.xml"
+    type: "rss"
+    reliability: 0.8
+
+  - name: "Хабр"
+    url: "https://habr.com/ru/rss/articles/?fl=ru"
+    type: "rss"
+    reliability: 0.7
+
+topics:
+  - "Макроэкономика, ставки, инфляция"
+  - "AI, нейросети, AI-агенты"
+  - "IT-рынок, кадры, найм"
+  - "Налоги и трансграничное регулирование"
+  - "Кибербезопасность и утечки данных"
+  - "Здоровье и безопасность продуктов"
+  - "Технологии и инструменты"
+
+keywords:
+  - "ключевая ставка"
+  - "ставки по вкладам"
+  - "AI агенты"
+  - "трансграничные платежи"
+  - "кадровый голод"
+  - "утечка данных"
+  - "отравление"
+  - "скидка"
+  - "импортозамещение"
+  - "налоги"
+  - "ПВТ"
+
+llm:
+  model: "qwen2.5:7b"
+  fast_model: "qwen2.5:1.5b-instruct"
+  embed_model: "nomic-embed-text"
+  temperature: 0.2
+  max_tokens: 1200
+  timeout_sec: 120
+  num_ctx: 8192
+
+pipeline:
+  max_raw_per_source: 8
+  cluster_threshold: 0.86
+  relevance_min_confidence: 0.4
+  max_actions_per_day: 10
+  max_watch_per_day: 3
+  max_predictions_weekly: 5
+  history_days: 30
+
+scoring:
+  effort_normalizer: 30
+  alert_impact: 4
+  alert_urgency: 4
+
+schedule:
+  daily_cron: "0 6 * * *"
+  weekly_cron: "0 18 * * 5"
+
+output:
+  digests_dir: "./data/digests"
+  format: "markdown"
+
+storage:
+  sqlite_path: "./data/agent.sqlite"
+  chroma_path: "./data/chroma"
+  collection_name: "events_cosine"
+
+logging:
+  dir: "./logs"
+  level: "INFO"

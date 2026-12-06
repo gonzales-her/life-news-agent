@@ -1,0 +1,1 @@
+{"label": "ежедневно", "script": "main.py", "args": "ежедневно --skip-preflight", "pid": 21429, "log": "/Users/aspera/life-news-agent/logs/jobs/ежедневно_20261121_195351.log", "exit_file": "/Users/aspera/life-news-agent/logs/jobs/ежедневно_20261121_195351.exit", "started": "2026-11-21T19:53:51"}

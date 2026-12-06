@@ -1,0 +1,76 @@
+# Реестр дефектов. Каждое исправление обязано иметь критерий проверки.
+version: 1
+updated: 2026-11-21
+
+defects:
+  - id: D1
+    title: Недельный аналитик обходит relevance gate
+    evidence: "weekly_review берёт db.recent_events без фильтра; событие 8 (Nvidia) отброшено gate, но стало basis прогноза 11"
+    level: architecture
+    status: open
+    fix_criterion: "ни один прогноз не имеет basis_event_ids, содержащих DROP-событие"
+    metric: predictions_from_dropped_events == 0
+
+  - id: D2
+    title: Дублирование текста при парсинге
+    evidence: "raw_items для kommersant.ru/doc/9127169 содержит заголовок и lead дважды"
+    level: parsing
+    status: open
+    fix_criterion: "доля событий с дублями абзацев = 0"
+    metric: dup_text_rate == 0
+
+  - id: D3
+    title: Провенанс не хранится
+    evidence: "цепочка Ъ -> Business Insider -> пресс-релиз NVIDIA отсутствует в модели данных"
+    level: data_model
+    status: open
+    fix_criterion: "у каждого извлечённого факта есть primary_url и hops до первоисточника"
+    metric: facts_with_provenance_share == 1.0
+
+  - id: D4
+    title: Числа и триггеры прогноза не сверяются с событием
+    evidence: "прогноз 11: 'вернётся к уровню до $1 трлн' при падении НА 1.04 трлн; триггер 'новая продукция' вместо управленческого скандала"
+    level: validation
+    status: open
+    fix_criterion: "0 прогнозов с числами, не выводимыми из facts события-основания"
+    metric: prediction_numeric_mismatch == 0
+
+  - id: D5
+    title: Нет слоя агрегации в сюжет
+    evidence: "5 публикаций Ъ про уход Хуанга 12-21.11 = один развивающийся сюжет, в БД会变成 5 events"
+    level: architecture
+    status: open
+    fix_criterion: "N публикаций одного сюжета -> 1 story с таймлайном"
+    metric: story_fragmentation == 1.0
+
+  - id: D6
+    title: Пустой discard_reason подменяется заглушкой
+    evidence: "10 из 21 DROP имели reason = fallback-строка кода, а не вывод модели"
+    level: observability
+    status: open
+    fix_criterion: "100% DROP содержат причину, сгенерированную моделью"
+    metric: fallback_reason_share == 0
+
+  - id: D7
+    title: confidence генерируется моделью, а не вычисляется
+    evidence: "одно и то же событие получало 0.8 / 0.7 / 0.8 в разных прогонах"
+    level: architecture
+    status: open
+    fix_criterion: "confidence вычисляется кодом из наблюдаемых признаков"
+    metric: model_emitted_confidence_used == false
+
+  - id: D8
+    title: Профиль описывает темы, а не активы
+    evidence: "security.digital.concerns = ['утечки данных']; finance.deposits без сумм и дат"
+    level: data
+    status: open
+    fix_criterion: "карточка действия ссылается на конкретный актив с параметрами"
+    metric: cards_with_concrete_asset_share
+
+  - id: D9
+    title: Нет тюнинга против фиксированного размеченного набора
+    evidence: "4 версии промптов, 6 правок пайплайна, метрики не считались, RSS менялся каждый прогон"
+    level: process
+    status: in_progress
+    fix_criterion: "любое изменение reasoning сопровождается замером на fixtures/events_v1"
+    metric: baseline_report_exists

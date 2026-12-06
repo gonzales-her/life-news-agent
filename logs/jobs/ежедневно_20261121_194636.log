@@ -1,0 +1,37 @@
+Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+Failed to send telemetry event CollectionAddEvent: capture() takes 1 positional argument but 3 were given
+
+[1/7] Сбор публикаций (без LLM)
+  РБК
+  Коммерсантъ
+  Хабр
+  Новых публикаций: 23
+
+[2/7] Извлечение фактов (быстрая модель)
+    обработано 5/23
+    обработано 10/23
+    обработано 15/23
+    обработано 20/23
+  Извлечено: 22
+
+[3/7] Кластеризация событий (embeddings, без LLM)
+  Уникальных событий: 20
+
+[4/7] Relevance gate: событие × профиль
+    + technology.stack | Кит уплыл в мир агентов: что на самом деле поменялось в Dock
+    + technology.stack | Причина мирового парада багов
+    + security.digital.concerns | Что я попробовал на этой неделе #2. ИИ-менеджер для бизнеса 
+  Релевантных: 3 | отброшено: 17
+
+[5/7] Проектирование действий
+  Карточек: 3
+
+[6/7] Скоринг и отбор
+  В дайджест: действий 3, наблюдений 0
+
+[7/7] Формирование Markdown
+  Дайджест: data/digests/daily_2026-11-21.md
+
+Готово: data/digests/daily_2026-11-21.md

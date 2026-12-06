@@ -1,0 +1,396 @@
+{
+  "fixture_version": "events_v1",
+  "fixture_sha256": "be447852b02892d57698f17e8644f3a16b8613acc396c6f7a6bca202969b792f",
+  "labels": {
+    "1": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [
+        "нет подходящего слота"
+      ],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:04:11"
+    },
+    "2": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:04:27"
+    },
+    "3": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:04:31"
+    },
+    "4": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:04:33"
+    },
+    "5": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:04:37"
+    },
+    "6": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:04:42"
+    },
+    "7": {
+      "verdict": "знание",
+      "slots": [
+        "health.medications"
+      ],
+      "flags": [
+        "нет подходящего слота"
+      ],
+      "story_id": "",
+      "note": "слоты профиля нужны на русском, непонятно, как их распределять",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:04:46"
+    },
+    "8": {
+      "verdict": "действие",
+      "slots": [
+        "finance.investments"
+      ],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:04:48"
+    },
+    "9": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:04:51"
+    },
+    "10": {
+      "verdict": "знание",
+      "slots": [
+        "security.travel_risks"
+      ],
+      "flags": [
+        "текст не извлечён"
+      ],
+      "story_id": "WWIII-begin",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:05:39"
+    },
+    "11": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:05:42"
+    },
+    "12": {
+      "verdict": "знание",
+      "slots": [
+        "future_vision.horizon_10y"
+      ],
+      "flags": [],
+      "story_id": "world-influencer",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:06:28"
+    },
+    "13": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:06:33"
+    },
+    "14": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:07:05"
+    },
+    "15": {
+      "verdict": "действие",
+      "slots": [
+        "technology.interests"
+      ],
+      "flags": [],
+      "story_id": "ai-tools",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:07:35"
+    },
+    "16": {
+      "verdict": "действие",
+      "slots": [
+        "technology.interests"
+      ],
+      "flags": [],
+      "story_id": "ai-case-try",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:08:03"
+    },
+    "17": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:08:49"
+    },
+    "18": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:08:57"
+    },
+    "19": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "заголовок интересен, но сама статья - вода, которую не стоит использовать",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:10:08"
+    },
+    "20": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:15:17"
+    },
+    "21": {
+      "verdict": "действие",
+      "slots": [
+        "technology.tools"
+      ],
+      "flags": [],
+      "story_id": "news-dig-on",
+      "note": "изучить новую технологию",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:15:59"
+    },
+    "22": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:16:45"
+    },
+    "23": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:16:52"
+    },
+    "24": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:17:22"
+    },
+    "25": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:17:27"
+    },
+    "26": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:17:30"
+    },
+    "27": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:17:32"
+    },
+    "28": {
+      "verdict": "действие",
+      "slots": [
+        "future_vision.horizon_10y"
+      ],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:18:10"
+    },
+    "29": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:18:25"
+    },
+    "30": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:18:49"
+    },
+    "31": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:19:06"
+    },
+    "32": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:20:02"
+    },
+    "33": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:20:13"
+    },
+    "34": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:21:29"
+    },
+    "35": {
+      "verdict": "действие",
+      "slots": [
+        "technology.tools"
+      ],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:22:46"
+    },
+    "36": {
+      "verdict": "действие",
+      "slots": [
+        "technology.tools"
+      ],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:24:08"
+    },
+    "37": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [
+        "текст не извлечён"
+      ],
+      "story_id": "",
+      "note": "Страница недоступна",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:24:30"
+    },
+    "38": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:26:52"
+    },
+    "39": {
+      "verdict": "шум",
+      "slots": [],
+      "flags": [],
+      "story_id": "",
+      "note": "",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:27:25"
+    },
+    "40": {
+      "verdict": "знание",
+      "slots": [
+        "technology.tools"
+      ],
+      "flags": [],
+      "story_id": "",
+      "note": "Новость, с которой стоит ознакомиться",
+      "blind": true,
+      "labeled_at": "2026-11-23T19:29:40"
+    }
+  }
+}

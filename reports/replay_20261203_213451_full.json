@@ -1,0 +1,772 @@
+{
+  "8": {
+    "verdict": "PASS",
+    "exposure_ref": "technology.stack",
+    "confidence": 0.7,
+    "mechanism": "AI-агенты, упомянутые в событии, относятся к технологии, которую пользователь интересует.",
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не касается рынка разработки или конкурентов."
+      },
+      {
+        "slot": "technology.interests",
+        "rejected_because": "Событие не упоминает новые интересы или приёмы применения технологий."
+      },
+      {
+        "slot": "future_vision.long_term_bets",
+        "rejected_because": "Событие не касается долгосрочных ставок или инфраструктуры AI."
+      }
+    ]
+  },
+  "9": {
+    "verdict": "PASS",
+    "exposure_ref": "security.digital",
+    "confidence": 0.7,
+    "mechanism": "Событие связано с утечкой хлора, что может привести к взлому систем безопасности или фишингу.",
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не связано с IT-инфраструктурой или интеграциями"
+      },
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не касается клиентов или рынка разработки"
+      },
+      {
+        "slot": "health.conditions",
+        "rejected_because": "Событие не связано с физическим здоровьем или болезнями"
+      }
+    ]
+  },
+  "15": {
+    "verdict": "PASS",
+    "exposure_ref": "technology.stack",
+    "confidence": 0.7,
+    "mechanism": "Событие связано с использованием RAG, что относится к инструментам и технологиям, используемым в стеке.",
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не упоминает конкретные технологии из стека"
+      },
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не касается рынка или клиентов"
+      },
+      {
+        "slot": "technology.learning_goals",
+        "rejected_because": "Событие не связано с обучением или целями обучения"
+      }
+    ]
+  },
+  "16": {
+    "verdict": "PASS",
+    "exposure_ref": "technology.stack",
+    "confidence": 0.7,
+    "mechanism": "ИИ-агенты, упомянутые в событии, относятся к технологии, которую упоминает пользователь в профиле.",
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не включает конкретные изменения в рабочем стеке или новые инструменты."
+      },
+      {
+        "slot": "technology.learning_goals",
+        "rejected_because": "Событие не упоминает новые цели обучения или изменения в обучении."
+      },
+      {
+        "slot": "technology.tools",
+        "rejected_because": "Событие не упоминает новые инструменты или способы их применения."
+      }
+    ]
+  },
+  "19": {
+    "verdict": "PASS",
+    "exposure_ref": "technology.stack",
+    "confidence": 0.7,
+    "mechanism": "LLM и AI-агенты могут повлиять на стек технологий и процессы интеграции.",
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Слабая связь между заказной разработкой и внедрением LLM."
+      },
+      {
+        "slot": "business.processes",
+        "rejected_because": "Нет упоминания о конкретных процессах, затронутых LLM."
+      },
+      {
+        "slot": "future_vision.horizon_10y",
+        "rejected_because": "Слабая связь между LLM и долгосрочными целями."
+      }
+    ]
+  },
+  "21": {
+    "verdict": "PASS",
+    "exposure_ref": "technology.stack",
+    "confidence": 0.7,
+    "mechanism": "Spring Boot 4.2 включает новые функции, что может повлиять на текущий стек технологий компании.",
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Слабая связь между обновлением версии и текущим стеком технологий."
+      },
+      {
+        "slot": "technology.learning_goals",
+        "rejected_because": "Обновление версии не связано с конкретными учебными целями."
+      },
+      {
+        "slot": "technology.tools",
+        "rejected_because": "Обновление версии не связано с конкретными инструментами или их применением."
+      }
+    ]
+  },
+  "24": {
+    "verdict": "PASS",
+    "exposure_ref": "security.digital",
+    "confidence": 0.7,
+    "mechanism": "Событие связано с угрозами кибербезопасности, так как утечки данных и фишинг являются ключевыми рисками.",
+    "considered": [
+      {
+        "slot": "security.digital",
+        "rejected_because": "Событие не касается конкретных технологий или инструментов, а затрагивает общую цифровую безопасность."
+      },
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не связано с рынком разработки или AI-агентами."
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не затрагивает конкретные технологии или инструменты, а касается международных отношений."
+      }
+    ]
+  },
+  "25": {
+    "verdict": "PASS",
+    "exposure_ref": "family.children",
+    "confidence": 0.7,
+    "mechanism": "Событие косвенно затрагивает безопасность, что может быть важно для семьи.",
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не затрагивает IT-технологии или их применение."
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "Событие не связано с карьерными амбициями или профессиональными целями."
+      },
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не касается заказной разработки или AI-агентов."
+      }
+    ]
+  },
+  "28": {
+    "verdict": "PASS",
+    "exposure_ref": "security.digital",
+    "confidence": 0.7,
+    "mechanism": "Событие касается угрозы банкротства США, что может привести к увеличению рисков для цифровой инфраструктуры и утечек данных.",
+    "considered": [
+      {
+        "slot": "security.digital",
+        "rejected_because": "Событие не напрямую касается IT-инфраструктуры компании."
+      },
+      {
+        "slot": "business.cost_drivers",
+        "rejected_because": "Событие не затрагивает прямые финансовые показатели или риски."
+      }
+    ]
+  },
+  "35": {
+    "verdict": "PASS",
+    "exposure_ref": "technology.stack",
+    "confidence": 0.7,
+    "mechanism": "Docker обновил свой продуктный портфель с целью продвижения AI-агентов, что затрагивает стек технологий компании.",
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "связь с AI-агентами не является ключевой для бизнеса"
+      },
+      {
+        "slot": "business.processes",
+        "rejected_because": "обновление продуктов не затрагивает текущие процессы"
+      },
+      {
+        "slot": "technology.learning_goals",
+        "rejected_because": "обновление продуктов не связано с обучением новых навыков"
+      }
+    ]
+  },
+  "36": {
+    "verdict": "PASS",
+    "exposure_ref": "technology.stack",
+    "confidence": 0.7,
+    "mechanism": "RSA-токены упоминаются в событии, что затрагивает стек технологий.",
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "RSA-токены упоминаются в событии, но нет прямой связи с текущими технологиями COO"
+      },
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не затрагивает основные области деятельности COO"
+      },
+      {
+        "slot": "business.cost_drivers",
+        "rejected_because": "Событие не связано с себестоимостью или ФОТ"
+      }
+    ]
+  },
+  "37": {
+    "verdict": "PASS",
+    "exposure_ref": "technology.stack",
+    "confidence": 0.7,
+    "mechanism": "ИИ-инструменты SMART привели к сбоям в ПО, что затрагивает интеграционные технологии и стек.",
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не упоминает конкретные технологии интеграции"
+      },
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не затрагивает рынок заказной разработки или AI-агентов"
+      },
+      {
+        "slot": "security.digital",
+        "rejected_because": "Событие не упоминает утечки данных или взломы"
+      }
+    ]
+  },
+  "39": {
+    "verdict": "PASS",
+    "exposure_ref": "technology.stack",
+    "confidence": 0.7,
+    "mechanism": "Событие Kuber Conf 2026 затрагивает технологии Kubernetes и интеграцию, что связано с рабочим стеком COO.",
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Технологии Kubernetes и интеграция не напрямую связаны с заказной разработкой и AI-агентами"
+      },
+      {
+        "slot": "business.processes",
+        "rejected_because": "Процессы, такие как отчётность и дашборды, не упоминаются в событии"
+      },
+      {
+        "slot": "technology.learning_goals",
+        "rejected_because": "Цели обучения не упоминаются в событии"
+      }
+    ]
+  },
+  "40": {
+    "verdict": "PASS",
+    "exposure_ref": "technology.stack",
+    "confidence": 0.7,
+    "mechanism": "Событие касается автоматизации процессов общения с клиентами через API и интеграции различных систем, что связано с использованием технологий и инструментов.",
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не касается конкретных технологических решений, а описывает общую логику работы с клиентами."
+      },
+      {
+        "slot": "business.processes",
+        "rejected_because": "Событие не описывает операционные процессы в деталях, а касается общего подхода к обслуживанию клиентов."
+      },
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не касается рынка разработки или конкурентов, а описывает подход к обслуживанию клиентов."
+      }
+    ]
+  },
+  "1": {
+    "verdict": "DROP",
+    "discard_reason": "событие не затрагивает ключевые аспекты бизнеса или личной жизни",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "событие не связано с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "security.digital",
+        "rejected_because": "событие не содержит информации о цифровой безопасности"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "событие не связано с использованием технологий из стека"
+      }
+    ]
+  },
+  "2": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не имеет прямой связи с текущими операционными процессами, стратегией или карьерными планами пользователя",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Смерть наследника не влияет на текущие операции или стратегию в области заказной разработки и AI-агентов"
+      },
+      {
+        "slot": "business.processes",
+        "rejected_because": "Смерть наследника не изменяет текущие операционные процессы"
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "Смерть наследника не затрагивает карьерные планы или цели"
+      }
+    ]
+  },
+  "3": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не затрагивает ни одну из ключевых областей профиля.",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не связано с заказной разработкой или AI-агентами."
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не касается технологических инструментов или стека разработки."
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "Событие не связано с карьерными целями или развитием профиля."
+      }
+    ]
+  },
+  "4": {
+    "verdict": "DROP",
+    "discard_reason": "событие не затрагивает ключевые интересы профиля",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "событие не связано с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "событие не затрагивает инструменты или технологии"
+      },
+      {
+        "slot": "future_vision.horizon_10y",
+        "rejected_because": "событие не связано с образованием или поддержкой одарённых детей"
+      }
+    ]
+  },
+  "5": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не имеет прямой связи с ключевыми аспектами профиля",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не связано с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не связано с технологиями, используемыми в бизнесе"
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "Событие не связано с карьерными целями или технологиями"
+      }
+    ]
+  },
+  "6": {
+    "verdict": "DROP",
+    "discard_reason": "событие не имеет прямой связи с ключевыми аспектами бизнеса пользователя",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "событие не связано с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "business.processes",
+        "rejected_because": "процессы не затронуты"
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "событие не связано с карьерными планами"
+      }
+    ]
+  },
+  "7": {
+    "verdict": "DROP",
+    "discard_reason": "событие не затрагивает ключевые технологии, процессы или стратегические цели бизнеса",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "разработка препарата не затрагивает ключевые технологии"
+      },
+      {
+        "slot": "business.domain",
+        "rejected_because": "разработка препарата не связана с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "future_vision.horizon_10y",
+        "rejected_because": "разработка препарата не связана с миссией и видением будущего"
+      }
+    ]
+  },
+  "10": {
+    "verdict": "DROP",
+    "discard_reason": "событие не затрагивает ключевые аспекты бизнеса или личной жизни пользователя",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "событие не связано с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "security.digital",
+        "rejected_because": "событие не содержит упоминания утечек данных или взломов"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "событие не связано с использованием или развитием технологий"
+      }
+    ]
+  },
+  "11": {
+    "verdict": "DROP",
+    "discard_reason": "событие не затрагивает профессиональную сферу или личные обязательства пользователя",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "шахматы не связаны с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "family.children",
+        "rejected_because": "нет информации о влиянии на детей или образование"
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "шахматы не связаны с карьерными целями"
+      }
+    ]
+  },
+  "12": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не содержит информации, связанной с ключевыми словами профиля или ключевыми аспектами деятельности пользователя.",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не связано с заказной разработкой или AI-агентами."
+      },
+      {
+        "slot": "technology.interests",
+        "rejected_because": "Событие не касается интересов в области AI или автоматизации."
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "Событие не связано с карьерными целями или развитием профиля."
+      }
+    ]
+  },
+  "13": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не содержит информации, которая могла бы повлиять на ключевые аспекты бизнеса или личной жизни пользователя",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не связано с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "security.digital",
+        "rejected_because": "Событие не касается цифровой безопасности или угроз"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не связано с использованием технологий из стека"
+      }
+    ]
+  },
+  "14": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не затрагивает ключевые аспекты бизнеса или технологии, описанные в профиле.",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "событие не связано с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "событие не связано с конкретными технологиями или стеком"
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "событие не связано с карьерными целями или стеком технологий"
+      }
+    ]
+  },
+  "17": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не затрагивает ключевые интересы и направления профиля",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "нет упоминания ключевых технологий профиля"
+      },
+      {
+        "slot": "technology.learning_goals",
+        "rejected_because": "нет упоминания ключевых направлений обучения профиля"
+      },
+      {
+        "slot": "technology.tools",
+        "rejected_because": "нет упоминания ключевых инструментов профиля"
+      }
+    ]
+  },
+  "18": {
+    "verdict": "DROP",
+    "discard_reason": "событие не имеет прямого отношения к ключевым аспектам профиля пользователя",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "событие не касается рынка разработки или AI-агентов"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "событие не связано с использованием или развитием технологий"
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "событие не затрагивает карьерные амбиции или профессиональные цели"
+      }
+    ]
+  },
+  "20": {
+    "verdict": "DROP",
+    "discard_reason": "Книга SAFe Coaches Handbook не затрагивает ключевые аспекты бизнеса или технологии клиента",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.processes",
+        "rejected_because": "Управление бэклогом команды не является ключевым процессом для клиента"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Книга не упоминает конкретные технологии, используемые клиентом"
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "Книга не связана с карьерными целями клиента"
+      }
+    ]
+  },
+  "22": {
+    "verdict": "DROP",
+    "discard_reason": "声明主要涉及国际政治，对业务运营影响较小，未触及业务关键领域",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "声明与具体业务领域无直接关联"
+      },
+      {
+        "slot": "business.strategic_goals",
+        "rejected_because": "声明未直接影响战略目标"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "声明未涉及具体技术栈"
+      }
+    ]
+  },
+  "23": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не имеет прямого влияния на ключевые аспекты бизнеса или личной жизни профиля",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не связано с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не затрагивает IT-инфраструктуру или технологии"
+      },
+      {
+        "slot": "security.digital",
+        "rejected_because": "Событие не связано с цифровой безопасностью"
+      }
+    ]
+  },
+  "26": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не имеет прямого влияния на бизнес-процессы, стратегические цели или видение будущего клиента.",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не связано с заказной разработкой или AI-агентами."
+      },
+      {
+        "slot": "security.digital",
+        "rejected_because": "Событие не касается цифровой безопасности или угроз к IT-системам."
+      },
+      {
+        "slot": "future_vision.horizon_10y",
+        "rejected_because": "Событие не имеет прямого отношения к долгосрочным стратегиям или видению будущего клиента."
+      }
+    ]
+  },
+  "27": {
+    "verdict": "DROP",
+    "discard_reason": "событие не затрагивает ключевые аспекты бизнеса и не имеет прямой связи с ключевыми словами профиля",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "событие не связано с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "событие не затрагивает IT-технологии"
+      },
+      {
+        "slot": "future_vision.horizon_10y",
+        "rejected_because": "событие не связано с миссией и видением будущего"
+      }
+    ]
+  },
+  "29": {
+    "verdict": "DROP",
+    "discard_reason": "событие не затрагивает ни одну из ключевых сфер деятельности пользователя",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "событие не касается заказной разработки или AI-агентов"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "событие не упоминает технологии, используемые в стеке"
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "событие не связано с карьерными планами"
+      }
+    ]
+  },
+  "30": {
+    "verdict": "DROP",
+    "discard_reason": "Событие касается политики и безопасности, а не технологий или бизнес-процессов",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "security.digital",
+        "rejected_because": "Событие не касается цифровой безопасности"
+      },
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не влияет на заказную разработку или AI-агентов"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не касается инфраструктуры или технологий"
+      }
+    ]
+  },
+  "31": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не имеет прямого влияния на ключевые аспекты профиля пользователя",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не связано с заказной разработкой или AI-агентами"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "Событие не затрагивает стек технологий компании"
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "Событие не связано с карьерными целями"
+      }
+    ]
+  },
+  "32": {
+    "verdict": "DROP",
+    "discard_reason": "Запрос данных о вирусе не имеет прямого отношения к ключевым аспектам профиля пользователя.",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "health.conditions",
+        "rejected_because": "Запрос данных о вирусе не связан с личными заболеваниями или аллергиями пользователя."
+      },
+      {
+        "slot": "security.digital",
+        "rejected_because": "Запрос данных о вирусе не связан с цифровой безопасностью или угрозами, которые могут повлиять на бизнес или технологии профиля пользователя."
+      },
+      {
+        "slot": "security.food_safety",
+        "rejected_because": "Запрос данных о вирусе не связан с безопасностью продуктов или отравлениями, которые могут повлиять на здоровье или безопасность семьи пользователя."
+      }
+    ]
+  },
+  "33": {
+    "verdict": "DROP",
+    "discard_reason": "Событие касается международных отношений и военных действий, что не связано с бизнесом клиента",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "Событие не касается заказной разработки или AI-агентов"
+      },
+      {
+        "slot": "security.digital",
+        "rejected_because": "Событие не связано с цифровой безопасностью или утечками данных"
+      },
+      {
+        "slot": "future_vision.horizon_10y",
+        "rejected_because": "Событие не затрагивает миссию или видение будущего клиента"
+      }
+    ]
+  },
+  "34": {
+    "verdict": "DROP",
+    "discard_reason": "статья не содержит информации, которая могла бы повлиять на бизнес или другие аспекты профиля",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "business.domain",
+        "rejected_because": "статья не связана с рынком разработки или AI-агентов"
+      },
+      {
+        "slot": "technology.stack",
+        "rejected_because": "статья не упоминает новые технологии или инструменты"
+      },
+      {
+        "slot": "future_vision.career_goal",
+        "rejected_because": "статья не связана с карьерными перспективами"
+      }
+    ]
+  },
+  "38": {
+    "verdict": "DROP",
+    "discard_reason": "Событие не затрагивает текущие бизнес-процессы или технологии компании",
+    "reason_is_fallback": false,
+    "considered": [
+      {
+        "slot": "technology.stack",
+        "rejected_because": "ClawDOS не упоминается в текущем стеке технологий"
+      },
+      {
+        "slot": "technology.learning_goals",
+        "rejected_because": "ClawDOS не связан с текущими целями обучения"
+      },
+      {
+        "slot": "technology.tools",
+        "rejected_because": "ClawDOS не упоминается в текущих инструментах"
+      }
+    ]
+  }
+}
